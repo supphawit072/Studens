@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { Student } from '@prisma/client';
 import React from 'react';
-import DeleteStudentButton from './components/DeleteStudentButton'; // ปรับ path ตามตำแหน่งไฟล์จริง
+import DeleteStudentButton from '../components/DeleteStudentButton'; // ปรับ path ตามตำแหน่งไฟล์จริง
 
 interface Props {
   students: Student[];
